@@ -1,0 +1,50 @@
+# Local configs and generated outputs
+configs/
+outputs/
+outputs_eval/
+
+# Python caches and local environments
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.*
+!.env.example
+.venv/
+.venv-kfs/
+.venv-kfs-py312-backup/
+.python-version
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Frontend and build artifacts
+node_modules/
+apps/studio/node_modules/
+dist/
+build/
+apps/studio/dist/
+*.tsbuildinfo
+*.log
+.cache/
+
+# Local tooling state
+.claude/
+
+# Model weights and large local assets
+*.pt
+*.safetensors
+*.ckpt
+Archive/
+data/
+LSDM/
+third_party/
+
+# Example workspace outputs
+examples/sample_project/*.yaml
+examples/sample_project/render/
